@@ -1,2 +1,2 @@
 # sam-info-tech-
-stote app
+store app
